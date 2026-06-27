@@ -1,0 +1,9 @@
+{
+    "name": "Vrh3rightarm",
+    "urdf": "vrh3rightarm/vrh3rightarm.urdf",
+    "end_effector": "robotiq_arg2f_base_link",
+    "resolution": 32,
+    "template": "templates/fk_template.hh",
+    "subtemplates": [{"name": "ccfk", "template": "templates/ccfk_template.hh"}],
+    "output": "vrh3rightarm_fk.hh"
+}

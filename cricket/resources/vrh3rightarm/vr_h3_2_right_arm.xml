@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<mujoco model="vr_h3_2_right_arm">
+  <compiler angle="radian" meshdir="assets"/>
+
+  <asset>
+    <mesh name="waist_roll_link" file="waist_roll_link.stl"/>
+    <mesh name="right_shoulder_pitch_link" file="right_shoulder_pitch_link.stl"/>
+    <mesh name="right_shoulder_roll_link" content_type="model/stl" file="right_shoulder_roll_link.stl"/>
+    <mesh name="right_shoulder_yaw_link" content_type="model/stl" file="right_shoulder_yaw_link.stl"/>
+    <mesh name="right_elbow_pitch_link" content_type="model/stl" file="right_elbow_pitch_link.stl"/>
+    <mesh name="right_wrist_yaw_link" content_type="model/stl" file="right_wrist_yaw_link.stl"/>
+    <mesh name="right_wrist_roll_link" content_type="model/stl" file="right_wrist_roll_link.stl"/>
+    <mesh name="right_wrist_pitch_link" content_type="model/stl" file="right_wrist_pitch_link.stl"/>
+  </asset>
+
+  <worldbody>
+    <body name="waist_roll_link" pos="0 0 0.151" quat="0 0.707107 0 0.707107">
+      <inertial pos="0.24081 -0.00061 -0.02976" quat="0.001751 0.998732 -0.005492 -0.050013" mass="23.2216" diaginertia="0.219772 0.407903 0.485521"/>
+      <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="waist_roll_link"/>
+      <body name="right_shoulder_pitch_link" pos="0.3678 0.2075 0" quat="0.030844 -0.030844 -0.706434 0.706434">
+        <inertial pos="-0.00071 0.00768 0.01999" quat="0.472255 0.524299 0.488756 0.513033" mass="0.34718" diaginertia="0.0004754 0.0008543 0.0010136"/>
+        <joint name="right_shoulder_pitch_joint" pos="0 0 0" axis="0 0 1" range="-3.14 1.047" actuatorfrcrange="-134 134"/>
+        <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_shoulder_pitch_link"/>
+        <body name="right_shoulder_roll_link" quat="-0.477707 -0.477707 0.521341 -0.521341">
+          <inertial pos="-0.00009 -0.0509 -0.0007" quat="0.484908 0.515325 0.506453 0.492757" mass="2.84926" diaginertia="0.0026472 0.0105947 0.0107584"/>
+          <joint name="right_shoulder_roll_joint" pos="0 0 0" axis="0 0 1" range="-2.356 0" actuatorfrcrange="-134 134"/>
+          <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_shoulder_roll_link"/>
+          <body name="right_shoulder_yaw_link" pos="0 -0.25 0" quat="0.5 -0.5 0.5 0.5">
+            <inertial pos="0.00564 0.01591 0.06317" quat="0.615396 0.310139 0.417349 -0.592386" mass="0.27556" diaginertia="0.0002807 0.0005531 0.0005825"/>
+            <joint name="right_shoulder_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.967 2.967" actuatorfrcrange="-134 134"/>
+            <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_shoulder_yaw_link"/>
+            <body name="right_elbow_pitch_link" quat="0.5 0.5 -0.5 0.5">
+              <inertial pos="-0.00005 0.046961 -0.000502" quat="0.692872 0.720341 -0.025042 0.020272" mass="2.58238" diaginertia="0.0025254 0.0024246 0.0021331"/>
+              <joint name="right_elbow_pitch_joint" pos="0 0 0" axis="0 0 1" range="-0.524 1.571" actuatorfrcrange="-134 134"/>
+              <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_elbow_pitch_link"/>
+              <body name="right_wrist_yaw_link" pos="0 0.247 0" quat="0.5 0.5 -0.5 0.5">
+                <inertial pos="0.00007 -0.00104 0.06478" quat="0.016789 -0.706675 0.011006 -0.707253" mass="0.81745" diaginertia="0.0006455 0.0008744 0.00106"/>
+                <joint name="right_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.967 2.967" actuatorfrcrange="-66 66"/>
+                <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_wrist_yaw_link"/>
+                <body name="right_wrist_roll_link" quat="0.5 0.5 -0.5 0.5">
+                  <inertial pos="-0.00994 0.00407 0.00007" quat="0.512098 0.472819 0.474045 0.538032" mass="0.57618" diaginertia="0.0002407 0.000305 0.0003116"/>
+                  <joint name="right_wrist_roll_joint" pos="0 0 0" axis="0 0 1" range="-0.698 1.134" actuatorfrcrange="-25 25"/>
+                  <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_wrist_roll_link"/>
+                  <body name="right_wrist_pitch_link" pos="-0.01 0 0" quat="0.707107 0.707107 0 0">
+                    <inertial pos="-0.03317 0.00001 -0.01726" quat="0.912924 0.002075 -0.408123 0.000879" mass="0.14523" diaginertia="0.000043 0.0001059 0.0001169"/>
+                    <joint name="right_wrist_pitch_joint" pos="0 0 0" axis="0 0 1" range="-0.96 0.96" actuatorfrcrange="-25 25"/>
+                    <geom type="mesh" contype="0" conaffinity="0" group="2" mesh="right_wrist_pitch_link"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>
