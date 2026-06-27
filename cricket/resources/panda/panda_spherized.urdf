@@ -14,12 +14,12 @@
 				<color rgba="1. 1. 1. 1."></color>
 			</material>
 		</visual>
-		<collision>
+		<!-- <collision>
 			<geometry>
 				<sphere radius="0.08"></sphere>
 			</geometry>
 			<origin xyz="0.0 0.0 0.05" rpy="0 0 0"></origin>
-		</collision>
+		</collision> -->
 	</link>
 	<link name="panda_link1">
 		<inertial>

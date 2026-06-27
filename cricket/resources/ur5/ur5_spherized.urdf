@@ -5,7 +5,7 @@
  <joint name="offset_joint" type="fixed">
     <parent link="offset_link"/>
     <child link="base_link"/>
-    <origin xyz="0.0 0.0 0.9144" rpy="0 0 1.57" />
+    <origin xyz="0.0 0.0 0.0" rpy="0 0 1.57" />
  </joint>
 	<link name="base_link">
 		<visual>
@@ -13,12 +13,12 @@
 				<mesh filename="package://meshes/ur5/visual/base.dae"></mesh>
 			</geometry>
 		</visual>
-		<collision>
+		<!-- <collision>
 			<geometry>
 				<sphere radius="0.08"></sphere>
 			</geometry>
 			<origin xyz="0 0 0" rpy="0 0 0"></origin>
-		</collision>
+		</collision> -->
 		<inertial>
 			<mass value="4.0"></mass>
 			<origin rpy="0 0 0" xyz="0.0 0.0 0.0"></origin>
