@@ -1,0 +1,9 @@
+{
+    "name": "Vrh3upper",
+    "urdf": "vrh3upper/vrh3upper.urdf",
+    "end_effector": "right_tcp",
+    "resolution": 32,
+    "template": "templates/fk_template.hh",
+    "subtemplates": [{"name": "ccfk", "template": "templates/ccfk_template.hh"}],
+    "output": "vrh3upper_fk.hh"
+}
