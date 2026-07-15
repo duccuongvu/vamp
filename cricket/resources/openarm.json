@@ -1,0 +1,9 @@
+{
+    "name": "Openarm",
+    "urdf": "openarm/openarm_v2_mujoco.urdf",
+    "end_effector": "openarm_left_ee_base_link",
+    "resolution": 32,
+    "template": "templates/fk_template.hh",
+    "subtemplates": [{"name": "ccfk", "template": "templates/ccfk_template.hh"}],
+    "output": "openarm_fk.hh"
+}

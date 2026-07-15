@@ -8,6 +8,7 @@ ROBOT_RRT_RANGES = {
     "baxter": 0.5,
     "iiwa": 1.0,
     "vrh3rightarm": 1.0,
+    "openarm": 1.0,
     }
 
 ROBOT_FIRST_JOINT_LOCATIONS = {
